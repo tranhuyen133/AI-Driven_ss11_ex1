@@ -119,7 +119,7 @@ createServer(async (request, response) => {
     }
 
     const clashStmt = db.prepare(
-      "SELECT id FROM bookings WHERE room_id = ? AND date = ? AND status = 'booked' AND start_time < ? AND end_time > ?",
+      "SELECT id FROM bookings WHERE room_id = ? AND date = ? AND status = 'booked' AND start_time <= ? AND end_time >= ?",
     );
 
     if (!repeatWeekly) {

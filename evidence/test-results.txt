@@ -1,0 +1,16 @@
+
+> test
+> node --test
+
+✔ C1: chặn đặt trùng giờ (87.469875ms)
+✔ C2: thiếu nội dung thì từ chối (2.771208ms)
+✔ C3: không cho lặp quá 12 tuần (2.292125ms)
+✔ C4: hai lịch liền kề đều được nhận (5.659917ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 166.132125
